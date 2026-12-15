@@ -1,8 +1,13 @@
 # -*- mode: python ; coding: utf-8 -*-
+# 使用 PyInstaller 提供的 SPECPATH 定位脚本，避免绑定某台机器的绝对路径。
+import os
+
+spec_root = os.path.dirname(os.path.abspath(SPECPATH))
+script = os.path.join(spec_root, "github_opener.py")
 
 
 a = Analysis(
-    ['D:/2026-12-08-21-49-20/output/github-check/github_opener.py'],
+    [script],
     pathex=[],
     binaries=[],
     datas=[],
