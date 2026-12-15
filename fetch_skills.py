@@ -1,4 +1,7 @@
 """通过 GitHub API（base64 content 字段）递归下载 skill 目录，避开 raw 域名。"""
+
+from __future__ import annotations
+
 import argparse
 import base64
 import json

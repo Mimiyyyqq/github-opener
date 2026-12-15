@@ -7,6 +7,8 @@
 退出码：0 = 已调起浏览器；1 = 网络检测失败或浏览器调起失败。
 """
 
+from __future__ import annotations
+
 import argparse
 import ssl
 import sys

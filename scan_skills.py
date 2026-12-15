@@ -1,4 +1,7 @@
 """扫描用户级 skills 目录，提取元数据用于重复度分析。"""
+
+from __future__ import annotations
+
 import argparse
 import json
 import os
